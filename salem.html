@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salem | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- ===== TITLE & INTRO ===== -->
+
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Salem – Land of Hills, Waterfalls & Ancient Fort Heritage</h1>
+    <p class="lead">
+      Salem is one of Tamil Nadu’s most diverse regions — blessed with mist-covered Yercaud hills,
+      ancient forts, powerful waterfalls, natural valleys, spiritual shrines and rich agriculture.
+      It is a perfect blend of nature, adventure and heritage.
+    </p>
+  </div>
+</section>
+
+<!-- ===== ABOUT SALEM  ===== -->
+
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">⛰️ The Charm of Hills & Valleys</h3>
+    <p class="info-text">
+      Salem is surrounded by the beautiful Shervaroyan mountain range. Yercaud, the crown jewel of these hills,
+      offers cool weather, dense forests, coffee estates and spectacular viewpoints.
+    </p>
+
+    <h3 class="sub-heading">💧 Waterfalls & Natural Retreats</h3>
+    <p class="info-text">
+      The district is home to some of the most scenic waterfalls in Tamil Nadu.
+      Kiliyur Falls is a monsoon wonder — dropping 300 feet into a lush green valley.
+    </p>
+
+    <h3 class="sub-heading">🏰 Historic Forts & Heritage</h3>
+    <p class="info-text">
+      Salem’s history comes alive through ancient structures like Sankagiri Fort,
+      once a strategic military fort used by both the Vijayanagara kings and the British.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Spiritual Legacy</h3>
+    <p class="info-text">
+      From the iconic 1008 Lingam Temple to hilltop shrines and old cave temples,
+      Salem has a strong spiritual significance rooted in Tamil tradition.
+    </p>
+
+    <h3 class="sub-heading">🏭 Steel City of Tamil Nadu</h3>
+    <p class="info-text">
+      Salem is one of India’s major steel production hubs. Industries, agriculture and textiles
+      play a major role in its thriving economy.
+    </p>
+
+    <h3 class="sub-heading">🌿 Culture & Lifestyle</h3>
+    <p class="info-text">
+      The people of Salem live a peaceful, traditional Tamil lifestyle while embracing modern city comforts.
+      The region is also known for mango cultivation and festival traditions.
+    </p>
+
+  </div>
+</section>
+
+<!-- ===== TOURIST PLACES ===== -->
+
+<section class="section">
+  <div class="container grid">
+
+    <!-- Sankagiri Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/salem/sankagiri.jpg" alt="Sankagiri Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Sankagiri Fort</h3>
+        <p>
+          A 15th century hill fort built by the Vijayanagara Empire — later used by the British as a major
+          military base. Offers wide panoramic valley views.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Sankagiri+Fort+Salem')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kiliyur Waterfalls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/salem/kiliyurfalls.jpg" alt="Kiliyur Waterfalls" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kiliyur Waterfalls</h3>
+        <p>
+          A breathtaking 300 ft waterfall descending from the Yercaud hills — stunning during monsoon
+          and popular for light trekking.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kiliyur+Waterfalls+Salem')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Yercaud -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/salem/yercaud.jpg" alt="Yercaud" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Yercaud Hill Station</h3>
+        <p>
+          Known as the “Jewel of South India” — filled with coffee plantations, lakes,
+          viewpoints, wildlife and cool weather throughout the year.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Yercaud+Hill+Station')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- 1008 Lingam Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/salem/1008lingam.jpeg" alt="1008 Lingam Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">1008 Lingam Temple</h3>
+        <p>
+          A rare sacred site featuring 1008 Shiva lingams arranged beautifully on Ariyanoor hill. A major
+          spiritual attraction of Salem district.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=1008+Lingam+Temple+Salem')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+
+<a href="#" class="scrollup">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

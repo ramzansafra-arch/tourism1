@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thiruvallur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+        INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Thiruvallur – Temples, Lakes & Ancient Tamil Heritage</h1>
+    <p class="lead">
+      Thiruvallur, located near Chennai, is a district known for peaceful lakes, historic forts,
+      ancient Vishnu temples, lush green fields and a calm countryside lifestyle.
+      It is a beautiful blend of spirituality, nature and Tamil culture.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+        ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🛕 Spiritual & Temple Heritage</h3>
+    <p class="info-text">
+      The district is home to famous temples like Veeraraghava Perumal Temple (Divya Desam),
+      Tiruttani Murugan Temple (one of the 6 Padai Veedus), and numerous ancient shrines
+      dating back to Pallava & Chola periods.
+    </p>
+
+    <h3 class="sub-heading">🌊 Lakes & Reservoirs</h3>
+    <p class="info-text">
+      Thiruvallur has major lakes such as Puzhal, Poondi and Chembarambakkam
+      — the lifeline water sources for Chennai city. These lakes offer calm scenic sunsets.
+    </p>
+
+    <h3 class="sub-heading">🏞 Natural Countryside</h3>
+    <p class="info-text">
+      The district is filled with green fields, mango farms, small hillocks and serene village landscapes.
+      Perfect for peaceful nature rides and photography.
+    </p>
+
+    <h3 class="sub-heading">🏰 History & Heritage</h3>
+    <p class="info-text">
+      Many ancient inscriptions, old forts, and historical structures from the Vijayanagara,
+      Pallava and Nayak eras can be found across the district.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Specialties</h3>
+    <p class="info-text">
+      Thiruvallur cuisine has authentic Tamil village-style dishes — thin parotta,
+      biryani, pongal, karupatti sweets and traditional filter coffee.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+        TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Veeraraghava Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruvallur/Veeraraghava.jpg" alt="Veeraraghava Perumal Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Veeraraghava Perumal Temple</h3>
+      <p>
+        One of the 108 Divya Desams — an ancient Vishnu temple located beside the Cooum river,
+        with beautiful Dravidian architecture and sacred ponds.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Veeraraghava+Perumal+Temple+Thiruvallur')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Puzhal Lake -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruvallur/puzhal.jpg" alt="Puzhal Lake" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Puzhal Lake</h3>
+      <p>
+        One of Chennai’s major water reservoirs — known for peaceful sunsets, bird sightings and scenic walking paths.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Puzhal+Lake')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+          FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

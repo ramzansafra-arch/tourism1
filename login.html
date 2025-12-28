@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <style>
+    :root {
+      --accent: #00a6a6;
+      --accent-2: #007f7f;
+      --dark: #023838;
+    }
+
+    /* Subtle gradient background */
+    body {
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      margin:0;
+      font-family:'Cinzel', serif;
+      background: linear-gradient(135deg, #e8f8f8, #cceeee, #b5e3e3);
+    }
+
+    .login-box{
+      background-color:rgba(255,255,255,0.7);
+      padding:30px;
+      border-radius:20px;
+      width:300px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.12);
+      text-align:center;
+      backdrop-filter:blur(8px);
+      position: relative;
+    }
+
+    .center-form-img {
+      width: 120px;
+      margin-bottom: 10px;
+      opacity: 0.9;
+    }
+
+    h1{
+      margin-top:0;
+      font-size:26px;
+      color:var(--dark);
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    label{ 
+      display:block; 
+      text-align:left; 
+      margin:10px 0 5px; 
+      color:var(--dark); 
+      font-weight:700; 
+      letter-spacing:0.5px;
+    }
+
+    input{
+      width:100%;
+      padding:8px 10px;
+      border-radius:8px;
+      border:1px solid #8bbaba;
+      outline:none;
+      font-size:14px;
+      font-family:'Cinzel', serif;
+      background:rgba(255,255,255,0.9);
+      color:var(--dark);
+      font-weight:600;
+    }
+
+    input:focus{
+      border-color:var(--accent);
+      box-shadow:0 0 6px rgba(0,166,166,0.4);
+    }
+
+    /* Password wrapper */
+    .password-wrapper {
+      position: relative;
+    }
+
+    /* Eye icon */
+    .eye-icon {
+      position: absolute;
+      right: 12px;
+      top: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      color: var(--dark);
+      opacity: 0.8;
+    }
+    .eye-icon:hover {
+      opacity: 1;
+    }
+
+    .button{
+      margin-top:15px;
+      background:var(--accent);
+      border:none;
+      padding:10px 0;
+      width:100%;
+      font-size:18px;
+      color:white;
+      border-radius:10px;
+      cursor:pointer;
+      transition:.3s;
+    }
+
+    .button:hover{
+      background:var(--accent-2);
+      box-shadow:0 0 10px rgba(0,166,166,0.5);
+    }
+
+    .link{
+      margin-top:14px; 
+      display:block;
+      color:var(--dark);
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+    }
+
+    .link:hover{ text-decoration:underline; }
+
+    .forgot-link{
+      margin-top:10px;
+      display:block;
+      font-size:13px;
+      color:#005f5f;
+      font-weight:600;
+      text-decoration:none;
+    }
+
+    .forgot-link:hover{
+      text-decoration:underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+
+    <img src="images/jallikattu.png" class="center-form-img" alt="Symbol">
+
+    <h1>LOGIN</h1>
+
+    <form id="loginForm">
+      <label>Email</label>
+      <input id="email" type="email" placeholder="enter email" required>
+
+      <label>Password</label>
+
+      <!-- Password field with eye toggle -->
+      <div class="password-wrapper">
+        <input id="password" type="password" placeholder="enter password" required>
+        <span class="eye-icon" id="toggleEye">👁️</span>
+      </div>
+
+      <button class="button">Login</button>
+    </form>
+
+    <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+
+    <a href="form.html" class="link">Don't have account? Sign Up</a>
+  </div>
+
+<script>
+
+/* Eye toggle */
+document.getElementById("toggleEye").addEventListener("click", () => {
+  const pass = document.getElementById("password");
+  if (pass.type === "password") {
+    pass.type = "text";
+    document.getElementById("toggleEye").textContent = "🙈";
+  } else {
+    pass.type = "password";
+    document.getElementById("toggleEye").textContent = "👁️";
+  }
+});
+
+/* Login API */
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+
+  fetch("http://localhost:8080/api/login",{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({email, password})
+  })
+  .then(res=>res.json())
+  .then(res=>{
+    if(res.status){
+      alert("Login Success");
+      localStorage.setItem("loggedUserName", res.firstName);
+      window.location="index.html";
+    }else{
+      alert(res.message);
+    }
+  })
+})
+
+</script>
+
+</body>
+</html>

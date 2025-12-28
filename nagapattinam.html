@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nagapattinam | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- Title + Lead -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Nagapattinam – Coastal Beauty, Ancient Ports & World-Famous Spiritual Destinations
+</h1>
+    <p class="lead">
+      A historic coastal region known for beautiful beaches, maritime heritage, ancient temples and world-famous spiritual destinations.
+      A peaceful seaside district filled with culture and timeless stories.
+    </p>
+  </div>
+</section>
+
+<!-- Culture / Nature / Lifestyle Section -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🌊 Coastal Beauty & Marine Heritage</h3>
+    <p class="info-text">
+      Nagapattinam has been a major port since the Chola Empire. With serene beaches, fishing harbours and ancient maritime routes,
+      the coastline here still carries centuries of ocean trade history.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Divine History</h3>
+    <p class="info-text">
+      From the legendary Naga Nathaswami Temple to ancient shrines mentioned in Tamil scriptures,
+      the district reflects deep spiritual traditions and Saiva heritage.
+    </p>
+
+    <h3 class="sub-heading">✝️ Spiritual Diversity</h3>
+    <p class="info-text">
+      Nagapattinam is home to Velankanni Basilica — one of the world’s most visited Christian pilgrimage centres,
+      attracting people of all religions throughout the year.
+    </p>
+
+    <h3 class="sub-heading">🍛 Coastal Food Culture</h3>
+    <p class="info-text">
+      Fresh seafood, traditional rice meals, prawn and crab dishes, temple prasadam and locally made sweets
+      highlight the authentic Nagapattinam cuisine.
+    </p>
+
+    <h3 class="sub-heading">❤️ Lifestyle & People</h3>
+    <p class="info-text">
+      The people of Nagapattinam are warm, spiritual and closely connected to the sea.
+      The district is known for its calm lifestyle, fishing communities and cultural harmony.
+    </p>
+
+  </div>
+</section>
+
+<!-- Places Grid -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Kodikarai Beach -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/nagapattinam/kodikarai.jpg" alt="Kodikarai Beach" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kodikarai Beach (Point Calimere)</h3>
+        <p>
+          A peaceful coastal stretch near wildlife forests — also mentioned in Kalki’s “Ponniyin Selvan”.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Point+Calimere+Beach')">
+        View in Google Maps
+      </button>
+    </article>
+
+    <!-- Poombuhar Beach -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/nagapattinam/poompuhar-beach.jpg" alt="Poombuhar Beach" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Poombuhar Beach</h3>
+        <p>
+          The ancient Chola port city beach — located at the meeting point of River Kaveri and Bay of Bengal.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Poombuhar+Beach')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Velankanni Church -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/nagapattinam/velankanni.jpg" alt="Velankanni Church" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Velankanni Basilica</h3>
+        <p>
+          One of the world’s most famous Christian pilgrimage sites — visited by millions every year.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Velankanni+Basilica')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Sri Naga Nathaswami Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/nagapattinam/naganathar.jpg" alt="Sri Naga Nathaswami Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Sri Naga Nathaswami Temple</h3>
+        <p>
+          One of Tamil Nadu’s most ancient Shiva temples — associated with serpent worship and the origin of the name “Nagapattinam”.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Sri+Naganathaswamy+Temple+Nagapattinam')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coimbatore | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- TITLE + INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Coimbatore – The Manchester of South India</h1>
+
+    <p class="lead">
+      Coimbatore, also known as Kovai, is a lively blend of temples, engineering heritage,
+      waterfalls, textiles, pleasant climate, and the world-famous Adiyogi statue.
+      It is a perfect destination for nature lovers, spiritual explorers, and adventure seekers.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE / NATURE / LIFESTYLE -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">⛰️ Nature, Hills & Waterfalls</h3>
+    <p class="info-text">
+      Surrounded by the Western Ghats, Coimbatore is home to beautiful waterfalls, wildlife,
+      forest routes, and scenic viewpoints — making it one of Tamil Nadu’s most peaceful
+      nature destinations.
+    </p>
+
+    <h3 class="sub-heading">🙏 Spiritual Heritage</h3>
+    <p class="info-text">
+      From ancient temples like Marudhamalai to spiritual centers like Isha Yoga,
+      Coimbatore offers a calm and uplifting experience for every visitor.
+    </p>
+
+    <h3 class="sub-heading">⚙️ Engineering & Textile Hub</h3>
+    <p class="info-text">
+      Called the Manchester of South India, Coimbatore is famous for its textile mills,
+      machinery industries, pumps, motors, and educational institutions.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Lifestyle</h3>
+    <p class="info-text">
+      Coimbatore is known for aromatic filter coffee, soft idlis, Kongu cuisine, and a warm,
+      friendly lifestyle. The city is clean, calm, and known for its hospitality.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOP DESTINATIONS -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Adiyogi -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cbe/isha2.jpg" alt="Adiyogi Statue" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Adiyogi Shiva Statue</h3>
+        <p>
+          The iconic 112-feet Adiyogi, set against the Velliangiri hills — a serene and breathtaking spiritual landmark.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Adiyogi+Coimbatore')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kovai Kondattam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cbe/kovai1.jpg" alt="Kovai Kondattam" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kovai Kondattam</h3>
+        <p>
+          A fun eco-friendly amusement park with water rides and adventure zones — perfect for families.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kovai+Kondattam')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Marudhamalai -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cbe/marudamalai.jpg" alt="Marudhamalai Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Marudhamalai Hill Temple</h3>
+        <p>
+          A beautiful 12th-century hill temple dedicated to Lord Murugan with panoramic valley views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Marudhamalai+Temple')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Monkey Falls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cbe/monkeyfalls.jpg" alt="Monkey Falls" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Monkey Falls</h3>
+        <p>
+          A refreshing natural waterfall on the Pollachi route — a peaceful hangout surrounded by greenery.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Monkey+Falls+Coimbatore')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kodiveri Dam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cbe/kodiveri.jpg" alt="Kodiveri Dam" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kodiveri Dam</h3>
+        <p>
+          A scenic dam across the Bhavani River — perfect for picnics and evening relaxation.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kodiveri+Dam')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

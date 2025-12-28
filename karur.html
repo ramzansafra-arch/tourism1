@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- Title + Lead -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Karur – Land of Ancient Temples, Sacred Rivers & timeless Tamil Heritage
+</h1>
+    <p class="lead">
+      Located on the banks of River Amaravathi and River Kaveri, Karur is one of Tamil Nadu’s oldest towns — 
+      famous for history, temples, culture and sacred energy.
+    </p>
+  </div>
+</section>
+
+<!-- Culture / Heritage / Nature -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏛️ Ancient Heritage & History</h3>
+    <p class="info-text">
+      Karur has been an important centre from the Sangam Age and served as a capital for Chera kings. 
+      The city still preserves ancient temples, inscriptions and sculptures that speak of its royal past.
+    </p>
+
+    <h3 class="sub-heading">🕉️ Spiritual Energy</h3>
+    <p class="info-text">
+      The district is home to powerful Shiva, Vishnu and Murugan temples. Ashrams and meditation centres 
+      around Karur make it a peaceful destination for spiritual travellers.
+    </p>
+
+    <h3 class="sub-heading">🌿 Rivers, Dams & Nature</h3>
+    <p class="info-text">
+      Flowing along the Kaveri river belt, Karur offers scenic riversides, bridges and dams. 
+      Sunset views near the Mayanur Barrage are especially beautiful.
+    </p>
+
+    <h3 class="sub-heading">🎭 Culture & Lifestyle</h3>
+    <p class="info-text">
+      Karur is known for handloom weaving, traditional cotton textiles, temple festivals and Tamil folk arts. 
+      People here are warm, humble and deeply connected to their cultural roots.
+    </p>
+
+    <h3 class="sub-heading">🍛 Local Food</h3>
+    <p class="info-text">
+      Karur cuisine is simple, tasty and authentic — known for traditional South Indian meals, 
+      river fish dishes, and famous Karur-style biryani.
+    </p>
+
+  </div>
+</section>
+
+<!-- Places Grid -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Sadasiva Brahmendra Samadhi -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karur/sadasiva-brahmendra-samadhi.jpg" alt="Sadasiva Brahmendra Samadhi" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Sadasiva Brahmendra Samadhi</h3>
+        <p>
+          A peaceful sacred site — the final resting place of the great saint Sadasiva Brahmendra, 
+          known for deep meditation and divine wisdom.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Sadasiva+Brahmendra+Samadhi+Karur')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Pugazhimalai Muruga Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karur/pugazhimalai.jpg" alt="Pugazhimalai Muruga Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Pugazhimalai Muruga Temple</h3>
+        <p>
+          A powerful hilltop Murugan temple with scenic views — a peaceful place full of devotion 
+          and natural beauty.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Pugazhimalai+Murugan+Temple+Karur')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kalyana Venkataramana Swamy Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karur/kalyana_venkatramana (5).jpg" alt="Kalyana Venkataramana Swamy Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kalyana Venkataramana Swamy Temple</h3>
+        <p>
+          A 1000+ year old Vishnu temple known for its beautiful architecture and ancient sculptures — 
+          a must-visit heritage site.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kalyana+Venkataramana+Swamy+Temple+Karur')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Mayanur Barrage -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karur/Mayanur Barrage.jpeg" alt="Mayanur Barrage" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Mayanur Barrage</h3>
+        <p>
+          A scenic riverside structure across Kaveri — perfect for enjoying calm breeze, greenery 
+          and peaceful sunset views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Mayanur+Barrage+Karur')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

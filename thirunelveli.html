@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tirunelveli | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+        INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Tirunelveli – Land of Waterfalls & Ancient Tamil Heritage</h1>
+    <p class="lead">
+      Tirunelveli, one of the oldest cities in Tamil Nadu, is blessed with majestic waterfalls,
+      sacred temples, heroic legends, fertile lands and deep Tamil cultural roots.
+      From lush Western Ghats to historic forts, it is a perfect blend of nature, devotion and tradition.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+        ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">💧 Waterfalls & Natural Beauty</h3>
+    <p class="info-text">
+      Tirunelveli district is home to some of South India's most spectacular waterfalls such as 
+      Kutralam and Manimuthar. Surrounded by dense forests, tea estates and misty mountains,
+      it is a paradise for nature lovers.
+    </p>
+
+    <h3 class="sub-heading">🛕 Ancient Temples</h3>
+    <p class="info-text">
+      Temples like Nellaiappar–Kanthimathi, Sankaran Kovil and Thirukurungudi
+      showcase centuries-old Tamil architecture and spiritual heritage.
+    </p>
+
+    <h3 class="sub-heading">⚔️ History & Bravery</h3>
+    <p class="info-text">
+      The legendary Veerapandiya Kattabomman, a symbol of Tamil courage, ruled this region.
+      His memorial fort attracts visitors who wish to learn about early freedom struggles.
+    </p>
+
+    <h3 class="sub-heading">🌾 Agriculture & Nature</h3>
+    <p class="info-text">
+      Fed by the Thamirabarani river, Tirunelveli’s lands are rich and fertile —
+      famous for paddy, plantain, jaggery and traditional farming.
+    </p>
+
+    <h3 class="sub-heading">🍬 Famous Tirunelveli Halwa</h3>
+    <p class="info-text">
+      The district is world-famous for its **Tirunelveli Iruttu Kadai Halwa** —
+      made with pure ghee and traditionally prepared waters of Thamirabarani.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+        TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Kutralam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thirunelveli/kutralam.jpg" alt="Kutralam Falls" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Kutralam</h3>
+      <p>
+        Famous as the “Spa of South India” — multiple waterfalls, fresh breeze and Western Ghats beauty.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kutralam+Falls')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Manimuthar Falls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thirunelveli/manimthar falls.jpg" alt="Manimuthar Falls" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Manimuthar Falls</h3>
+      <p>
+        Scenic waterfalls near the beautiful Manjolai Hills — a peaceful nature escape near Tirunelveli.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Manimuthar+Falls')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kattabomman Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thirunelveli/kattaboman.jpg" alt="Kattabomman Fort" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Kattabomman Memorial Fort</h3>
+      <p>
+        Built in honour of the legendary freedom fighter Veerapandiya Kattabomman — symbol of Tamil bravery.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kattabomman+Fort')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+          FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Bacasime+Antique&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #00a6a6;
+      --accent-2: #007f7f;
+      --dark: #023838;
+    }
+
+    /* ✨ Subtle gradient background */
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: linear-gradient(135deg, #e8f8f8, #cceeee, #b5e3e3);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .center-form-img {
+      width: 120px;
+      display: block;
+      margin: 0 auto 10px;
+      opacity: 0.9;
+    }
+
+    .review {
+      width: 340px;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px);
+      padding: 28px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+      text-align: center;
+      z-index: 2;
+    }
+
+    h1 {
+      margin-bottom: 14px;
+      color: var(--dark);
+      letter-spacing: 2px;
+    }
+
+    /* Darker premium labels */
+    form label {
+      font-size: 14px;
+      margin-top: 8px;
+      display: block;
+      text-align: left;
+      color: var(--dark);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Upgraded inputs */
+    form input {
+      width: 100%;
+      padding: 10px;
+      margin: 4px 0 12px;
+      border-radius: 10px;
+      border: 1px solid #8bbaba;
+      background: rgba(255, 255, 255, .85);
+      color: var(--dark);
+      font-weight: 600;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    form input:focus {
+      border-color: var(--accent);
+      box-shadow: 0px 0px 8px rgba(0, 166, 166, 0.5);
+    }
+
+    /* Password box wrapper */
+    .password-wrapper {
+      position: relative;
+    }
+
+    /* Eye icon styling */
+    .eye-icon {
+      position: absolute;
+      right: 12px;
+      top: 12px;
+      cursor: pointer;
+      font-size: 18px;
+      color: var(--dark);
+      opacity: 0.8;
+    }
+    .eye-icon:hover {
+      opacity: 1;
+    }
+
+    .button {
+      width: 100%;
+      padding: 12px;
+      border-radius: 14px;
+      border: 0;
+      background: var(--accent);
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      font-size: 17px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: var(--accent-2);
+      box-shadow: 0 0 10px rgba(0, 166, 166, 0.5);
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .center-form-img {
+        width: 90px;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="review">
+
+    <img src="images/silambam.png" class="center-form-img" alt="Symbol">
+
+    <h1>SIGN UP</h1>
+
+    <form id="signupForm">
+      <label>FIRST NAME</label>
+      <input id="firstName" type="text" placeholder="enter your first name" required>
+
+      <label>LAST NAME</label>
+      <input id="lastName" type="text" placeholder="enter your last name" required>
+
+      <label>PASSWORD</label>
+
+      <!-- 🔥 Password wrapper with toggle icon -->
+      <div class="password-wrapper">
+        <input id="password" type="password" placeholder="enter your password" required>
+        <span class="eye-icon" id="toggleEye">👁️</span>
+      </div>
+
+      <label>EMAIL</label>
+      <input id="email" type="email" placeholder="enter your email" required>
+
+      <label>MOBILE NUMBER</label>
+      <input id="mobile" type="number" placeholder="enter your mobile number" required>
+
+      <button type="submit" class="button">SIGN UP</button>
+
+      <br><br>
+      <a href="login.html">Already have an account?</a>
+    </form>
+  </div>
+
+<script>
+/* 👁️ Show/Hide password */
+document.getElementById("toggleEye").addEventListener("click", () => {
+  const passField = document.getElementById("password");
+  if (passField.type === "password") {
+    passField.type = "text";
+    document.getElementById("toggleEye").textContent = "🙈";
+  } else {
+    passField.type = "password";
+    document.getElementById("toggleEye").textContent = "👁️";
+  }
+});
+
+/* SIGNUP API */
+document.getElementById("signupForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const data = {
+    firstName: document.getElementById("firstName").value,
+    lastName: document.getElementById("lastName").value,
+    password: document.getElementById("password").value,
+    email: document.getElementById("email").value,
+    mobile: document.getElementById("mobile").value
+  };
+
+  fetch("http://localhost:8080/api/signup", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data)
+  })
+  .then(res => res.text())
+  .then(msg => {
+    alert(msg);
+    window.location = "verify-Otp.html";
+  });
+});
+</script>
+
+</body>
+</html>

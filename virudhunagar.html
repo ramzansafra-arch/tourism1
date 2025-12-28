@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Virudhunagar | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Virudhunagar</h1>
+    <p class="lead">
+      Land of Srivilliputhur Temple Tower, birthplace of Karmaveerar Kamarajar, and home to deep-rooted Tamil heritage.
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏛️ Culture & Heritage</h3>
+    <p class="info-text">
+      Virudhunagar is rich in history and devotion — from the iconic Srivilliputhur Andal Temple to age-old festivals, 
+      traditional arts, and vibrant Tamil culture. The district is also closely connected to India’s freedom struggle through Kamarajar.
+    </p>
+
+    <h3 class="sub-heading">🛕 Spiritual Landmarks</h3>
+    <p class="info-text">
+      Srivilliputhur is one of Tamil Nadu’s most sacred Vaishnavite centers. The massive temple tower is the official emblem of 
+      the Tamil Nadu Government — symbolizing pride and heritage.
+    </p>
+
+    <h3 class="sub-heading">🌿 Nature & Countryside</h3>
+    <p class="info-text">
+      Surrounded by villages, green fields and scenic countryside, Virudhunagar offers a calm rural charm and peaceful landscapes.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Specialties</h3>
+    <p class="info-text">
+      Virudhunagar is famous for spicy Chettinad-style food, traditional sweets, street snacks, and authentic Tamil meals. 
+      Murukku, Kari Dosa, and special temple prasadams are must-try!
+    </p>
+
+  </div>
+</section>
+
+<!-- PLACES SECTION -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Srivilliputhur Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/virudanagar/Srivilliputhur-Temple-Tower.webp" alt="Srivilliputhur Temple Tower" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Srivilliputhur Temple Tower</h3>
+        <p>
+          One of the tallest temple towers in Tamil Nadu — featured in the Tamil Nadu State emblem. A masterpiece of Dravidian architecture.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Srivilliputhur+Temple')">View in Maps</button>
+    </article>
+
+    <!-- Aandal Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/virudanagar/Aandal Temple.png" alt="Aandal Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Aandal Temple</h3>
+        <p>
+          Dedicated to Andal — the only female Alvar saint. A spiritually powerful temple visited by devotees across the state.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Aandal+Temple+Srivilliputhur')">View in Maps</button>
+    </article>
+
+    <!-- Mariamman Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/virudanagar/mariamman.jpg" alt="Arulmigu Mariamman Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Arulmigu Mariamman Temple</h3>
+        <p>
+          One of Virudhunagar’s most visited temples — believed to protect devotees and bless with health & prosperity.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Arulmigu+Mariamman+Temple+Virudhunagar')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- District Museum -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/virudanagar/District Museum.png" alt="Virudhunagar District Museum" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">District Museum</h3>
+        <p>
+          Showcases ancient artifacts, rare coins, cultural exhibits and memorabilia linked to Kamarajar’s life.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Virudhunagar+District+Museum')">View in Maps</button>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

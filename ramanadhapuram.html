@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ramanathapuram | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- ===== HEADER SECTION ===== -->
+
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Ramanathapuram – Land of Rameswaram, Kalam’s Legacy & Divine Ocean Wonders</h1>
+    <p class="lead">
+      Ramanathapuram is one of Tamil Nadu’s most iconic coastal districts — home to the sacred Ramanathaswamy Jyotirlinga Temple,
+      the engineering marvel Pamban Bridge, the legendary Dhanushkodi, and the memorial of Dr. APJ Abdul Kalam. 
+      A place where spirituality, history, nature and science come together.
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== ABOUT SECTION ===== -->
+
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🛕 Spiritual Significance</h3>
+    <p class="info-text">
+      Rameswaram is one of the four holy Char Dham pilgrimage sites and home to the famous Ramanathaswamy Temple —
+      one of the twelve Jyotirlingas dedicated to Lord Shiva. Lakhs visit every year for divine blessings and ritual baths.
+    </p>
+
+    <h3 class="sub-heading">🌊 Ocean, Beaches & Nature</h3>
+    <p class="info-text">
+      Ramanathapuram has stunning coastlines — crystal blue waters, calm beaches and the unique meeting point of two oceans at Dhanushkodi.
+      The district is a paradise for sea lovers, photography enthusiasts and peaceful nature explorers.
+    </p>
+
+    <h3 class="sub-heading">🌉 Engineering & Historic Marvels</h3>
+    <p class="info-text">
+      The century-old Pamban Bridge is India’s first sea bridge — a railway engineering masterpiece connecting mainland India to Rameswaram island.
+    </p>
+
+    <h3 class="sub-heading">🚀 Legacy of Dr. APJ Abdul Kalam</h3>
+    <p class="info-text">
+      The People’s President, Dr. APJ Abdul Kalam, was born in Rameswaram. His memorial stands as an inspiring symbol of science,
+      simplicity and patriotism.
+    </p>
+
+    <h3 class="sub-heading">🐚 Culture & Local Life</h3>
+    <p class="info-text">
+      Fishing villages, sacred rituals, ocean-based traditions and deep Tamil heritage make Ramanathapuram culturally unique.
+    </p>
+
+    <h3 class="sub-heading">🍤 Food & Cuisine</h3>
+    <p class="info-text">
+      The district is known for fresh seafood, traditional Tamil meals, neer dosa, crab masala, fish fry, coconut-based curries
+      and temple-style prasadham.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ===== TOURIST PLACES ===== -->
+
+<section class="section">
+  <div class="container grid">
+
+    <!-- Dr APJ Abdul Kalam Memorial -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ramanathapuram/apj.jpg" alt="Dr APJ Abdul Kalam Memorial" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Dr. APJ Abdul Kalam Memorial</h3>
+        <p>
+          A grand memorial dedicated to the People’s President — showcases his life journey, scientific achievements,
+          writings and vision for India.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Dr+APJ+Abdul+Kalam+Memorial+Rameswaram')" class="btn btn-primary">View in Maps</button>
+    </article>
+
+    <!-- Pamban Bridge -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ramanathapuram/pamban.jpg" alt="Pamban Bridge" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Pamban Bridge</h3>
+        <p>
+          India’s first sea bridge — an engineering wonder built in 1914. 
+          The view of the bridge surrounded by turquoise sea is breathtaking.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Pamban+Bridge+Rameswaram')" class="btn btn-primary">View in Maps</button>
+    </article>
+
+    <!-- Ramanathaswamy Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ramanathapuram/ramanadhasawamy.jpg" alt="Ramanathaswamy Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Ramanathaswamy Temple</h3>
+        <p>
+          One of the 12 Jyotirlingas — sacred corridor, spiritual atmosphere and holy wells make it one of India’s greatest pilgrimage temples.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Ramanathaswamy+Temple+Rameswaram')" class="btn btn-primary">View in Maps</button>
+    </article>
+
+    <!-- Dhanushkodi -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ramanathapuram/dhanushkodi.jpg" alt="Dhanushkodi Beach" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Dhanushkodi</h3>
+        <p>
+          The mystical ghost town of Tamil Nadu — the final point of India. 
+          Famous for its “ocean on both sides” road and surreal untouched beaches.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Dhanushkodi+Beach')" class="btn btn-primary">View in Maps</button>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+
+<a href="#" class="scrollup">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

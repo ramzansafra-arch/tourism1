@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chengalpattu | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- TITLE + INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Chengalpattu – Lakes, Hills & Heritage</h1>
+
+    <p class="lead">
+      Chengalpattu is one of Tamil Nadu’s most beautiful districts — known for peaceful lakes, 
+      heritage sites, wildlife attractions, scenic boat houses and beaches. 
+      A perfect weekend getaway close to Chennai.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE / HERITAGE / NATURE / LIFESTYLE -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🌊 Beautiful Lakes & Nature</h3>
+    <p class="info-text">
+      Kolavai Lake and other natural water bodies make Chengalpattu a calm, refreshing destination. 
+      The golden sunset views are among the best near Chennai.
+    </p>
+
+    <h3 class="sub-heading">🏛️ Ancient Temples & History</h3>
+    <p class="info-text">
+      From hill temples to old stone shrines, the district is home to many historical structures 
+      that reflect deep Tamil heritage and architectural beauty.
+    </p>
+
+    <h3 class="sub-heading">🐅 Wildlife & Adventure</h3>
+    <p class="info-text">
+      With attractions like Vandalur Zoo, crocodile parks, and forest areas, 
+      Chengalpattu is a hotspot for wildlife lovers and weekend explorers.
+    </p>
+
+    <h3 class="sub-heading">🏖️ Beaches & Boat Houses</h3>
+    <p class="info-text">
+      Scenic beaches, clean coastlines, and adventure boating at Mudaliarkuppam 
+      make the district a great spot for beach lovers.
+    </p>
+
+    <h3 class="sub-heading">🎭 Culture & Lifestyle</h3>
+    <p class="info-text">
+      Close to Chennai, the district beautifully blends urban lifestyle 
+      with traditional Tamil culture, festivals, and local markets.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOP PLACES -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Kolavai Lake -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/chengalpattu/kolavai.jpg" alt="Kolavai Lake" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kolavai Lake</h3>
+        <p>Calm freshwater lake known for golden sunset views and photography spots.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kolavai+Lake+Chengalpattu')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Bhairava Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/chengalpattu/bhairava temple.jpg" alt="Bhairava Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Bhairava Temple</h3>
+        <p>A peaceful hill-surrounded temple ideal for meditation and spiritual visits.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Bhairava+Temple+Chengalpattu')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Vandalur Zoo -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/chengalpattu/vandalur1.jpg" alt="Vandalur Zoo" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Vandalur Zoo</h3>
+        <p>India’s first and biggest public zoo — home to 2,000+ animals and birds.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Vandalur+Zoo')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Mahabalipuram -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/chengalpattu/Mahabalipuram.jpg" alt="Mahabalipuram" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Mahabalipuram</h3>
+        <p>UNESCO World Heritage site known for its Shore Temple, Pancha Rathas and rock sculptures.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Mahabalipuram')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Mudaliarkuppam Boat House -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/chengalpattu/mudaliarkuppam.jpg" alt="Mudaliarkuppam Boat House" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Mudaliarkuppam Boat House</h3>
+        <p>Beautiful beach + boating attraction with scenic backwaters and clean shores.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Mudaliarkuppam+Boat+House')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

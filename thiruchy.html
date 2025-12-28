@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiruchirappalli | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+        INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Tiruchirappalli – The Historic Heart of Tamil Nadu</h1>
+    <p class="lead">
+      Popularly known as Trichy, this ancient city is home to India's largest temple complex,
+      3-billion-year-old rock formations, mighty Chola dams and timeless cultural heritage.
+      A perfect blend of spirituality, architecture, history and learning.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+        ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏛️ City of Temples & Heritage</h3>
+    <p class="info-text">
+      Trichy houses some of the most iconic heritage structures in Tamil Nadu, including the massive
+      Sri Ranganathaswamy Temple and the Tiruchirappalli Rockfort — reminders of the city’s ancient roots.
+    </p>
+
+    <h3 class="sub-heading">🕉️ Spiritual Powerhouse</h3>
+    <p class="info-text">
+      Srirangam — the world’s largest functioning Hindu temple — attracts millions of devotees every year.
+      Jambukeswarar Temple, representing the Water element, adds to Trichy’s divine importance.
+    </p>
+
+    <h3 class="sub-heading">🌉 Engineering Wonders</h3>
+    <p class="info-text">
+      Kallanai, the Grand Anicut built by Karikala Chola over 2000 years ago,
+      is still in use and is one of the oldest water-regulation structures in the world.
+    </p>
+
+    <h3 class="sub-heading">🎓 Education Hub</h3>
+    <p class="info-text">
+      Trichy is home to top institutions like NIT Trichy, IIM Trichy and Bharathidasan University,
+      making it one of South India’s leading education centers.
+    </p>
+
+    <h3 class="sub-heading">🌆 Culture & City Life</h3>
+    <p class="info-text">
+      The city balances tradition with modern urban lifestyle —
+      friendly people, clean streets, serene temples and vibrant markets define Trichy's charm.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+        TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- St Joseph Church -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thiruchy/St-Josephs-Church-Trichy-Tamil-Nadu.webp" alt="St Joseph Church Trichy">
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">St. Joseph’s Church</h3>
+      <p>
+        Built by the French in 1792 — peaceful, historic and beautiful old architecture.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=St+Joseph+Church+Trichy')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Srirangam Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thiruchy/Sri-Ranganathaswamy-Temple-Cover.webp" alt="Srirangam Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Sri Ranganathaswamy Temple (Srirangam)</h3>
+      <p>
+        Largest functioning Hindu temple in the world — dedicated to Lord Ranganatha.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Srirangam+Temple+Trichy')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Rock Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thiruchy/rockt.jpg" alt="Tiruchirappalli Rockfort" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Rock Fort</h3>
+      <p>
+        3-billion-year-old rock, ancient fort and temple complex. The view from the top is incredible!
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Rockfort+Trichy')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Kallanai -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thiruchy/Kallanai.jpg" alt="Kallanai Dam">
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Kallanai (Grand Anicut)</h3>
+      <p>
+        2000+ year old dam built by Karikala Chola — still functioning! One of the oldest water works in the world.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kallanai+Dam+Trichy')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Jambukeswarar -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thiruchy/jambukeswarar.jpeg" alt="Jambukeswarar Temple">
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Jambukeswarar Temple</h3>
+      <p>
+        One of the Pancha Bhoota Sthalam — dedicated to Lord Shiva representing the “Water” element.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Jambukeswarar+Temple+Trichy')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+          FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

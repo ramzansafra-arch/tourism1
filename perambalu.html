@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perambalur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Perambalur – Land of Ancient Forts, Fossil Forests & Hill Beauty</h1>
+    <p class="lead">
+      Perambalur is a district rich with ancient history, archaeological wonders, unique natural formations 
+      and scenic hill landscapes. From centuries-old forts to 120-million-year-old fossil forests, 
+      Perambalur blends heritage, science and nature in a very special way. 
+      The district is surrounded by the beautiful Pachaimalai Hills, serene rural landscapes and powerful temples.
+    </p>
+  </div>
+</section>
+
+<!-- ====== ABOUT SECTION ====== -->
+
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏞️ Nature & Hill Beauty</h3>
+    <p class="info-text">
+      Perambalur is surrounded by the scenic Pachaimalai Hills, known for waterfalls, 
+      tribal culture, trekking spots and lush green surroundings. 
+      The region is calm, fresh and perfect for peaceful getaways.
+    </p>
+
+    <h3 class="sub-heading">🏰 Ancient History & Heritage</h3>
+    <p class="info-text">
+      From the historic Ranjankudi Fort to ancient temples and archaeological sites, 
+      Perambalur holds deep cultural and historical significance dating back to early Tamil kingdoms.
+    </p>
+
+    <h3 class="sub-heading">🪵 Geological Wonders</h3>
+    <p class="info-text">
+      Perambalur is home to India’s famous Fossil Wood Park — a National Geo-Heritage Site 
+      where tree trunks that existed 120 million years ago are preserved naturally.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Traditions</h3>
+    <p class="info-text">
+      The district is known for powerful shrines like Siruvachur Madhurakali Amman Temple, 
+      attracting thousands of devotees every week. 
+      Traditional festivals reflect the spiritual richness of the region.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Life</h3>
+    <p class="info-text">
+      Perambalur is famous for its fresh farm produce, pure village-style dishes, 
+      traditional millet foods and simple home-cooked delicacies. 
+      The rural lifestyle here is peaceful and culturally rooted.
+    </p>
+
+  </div>
+</section>
+
+<!-- ====== TOURIST PLACES GRID ====== -->
+
+<section class="section">
+  <div class="container grid">
+
+    <!-- Ranjankudi Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/perambalur/ranjankudi.jpg" alt="Ranjankudi Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Ranjankudi Fort</h3>
+        <p>
+          A 15th-century fort known for the historic Battle of Valikondah. 
+          The moat and stone walls still reflect its strong military past.
+        </p>
+      </div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Ranjankudi+Fort')">View in Maps</button>
+    </article>
+
+    <!-- Mayil Ootru Waterfalls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/perambalur/mayil uthu.jpg" alt="Mayil Ootru Waterfalls" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Mayil Ootru Waterfalls</h3>
+        <p>
+          A hidden waterfall deep inside Pachaimalai Hills — fresh, peaceful and surrounded by pure greenery.
+        </p>
+      </div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Mayil+Ootru+Waterfalls')">View in Maps</button>
+    </article>
+
+    <!-- Fossil Wood Park -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/perambalur/fossil.jpeg" alt="National Fossil Wood Park" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">National Fossil Wood Park</h3>
+        <p>
+          A National Geo-Heritage Site showcasing naturally fossilized tree trunks 
+          from the Jurassic period — 120 million years old!
+        </p>
+      </div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=National+Fossil+Wood+Park+Sathanur')">View in Maps</button>
+    </article>
+
+    <!-- Siruvachur Amman Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/perambalur/siruvachur.jpg" alt="Siruvachur Madhurakali Amman Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Siruvachur Madhurakali Amman Temple</h3>
+        <p>
+          A powerful & famous Amman temple open only on Mondays and Fridays. 
+          Devotees come from across Tamil Nadu seeking blessings.
+        </p>
+      </div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Siruvachur+Madhurakali+Amman+Temple')">View in Maps</button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

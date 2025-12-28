@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thanjavur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+      TITLE & INTRO
+========================= -->
+
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Thanjavur – The Glorious Chola Capital of Tamil Nadu</h1>
+    <p class="lead">
+      Thanjavur (Tanjore) is one of India’s greatest cultural capitals — home to the mighty Chola Empire, UNESCO temples,
+      classical art forms, Tanjore paintings, royal palaces and ancient Tamil literature. 
+      Known as the *Rice Bowl of Tamil Nadu*, it is a timeless blend of architecture, spirituality and heritage.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+      ABOUT SECTION
+========================= -->
+
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏛️ Chola Architecture & Temples</h3>
+    <p class="info-text">
+      Thanjavur is the crown jewel of Chola temple architecture. The Periya Kovil built by 
+      Raja Raja Chola is a UNESCO World Heritage monument and one of the greatest masterpieces 
+      of stone engineering in the world.
+    </p>
+
+    <h3 class="sub-heading">🎨 Art, Culture & Classical Heritage</h3>
+    <p class="info-text">
+      Famous for Bharatanatyam, Carnatic music, bronze idol making and the world-famous  
+      Tanjore paintings, the district stands as the cultural heartbeat of Tamil Nadu.
+    </p>
+
+    <h3 class="sub-heading">📚 Literature & Tamil Legacy</h3>
+    <p class="info-text">
+      Thanjavur was home to ancient Tamil scholars, poets and Chola libraries.  
+      The Saraswathi Mahal Library holds manuscripts that date back several centuries.
+    </p>
+
+    <h3 class="sub-heading">👑 Royal History</h3>
+    <p class="info-text">
+      The Nayaks and Marathas ruled Thanjavur after the Cholas, contributing grand palaces, 
+      art galleries and cultural festivals that continue today.
+    </p>
+
+    <h3 class="sub-heading">🍛 Cuisine & Lifestyle</h3>
+    <p class="info-text">
+      Thanjavur cuisine is wholesome and traditional — from steaming pongal, kozhambu, 
+      sattvic offerings to festival dishes made in brass vessels.
+      Life here is peaceful, spiritual and connected deeply to Tamil traditions.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+      TOURIST ATTRACTIONS
+========================= -->
+
+<section class="section">
+  <div class="container grid">
+
+    <!-- Brihadeeswarar Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thanjavur/periyakovil.jpg" alt="Brihadeeswarar Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Thanjai Periya Kovil (Brihadeeswarar Temple)</h3>
+        <p>
+          A UNESCO World Heritage Site built by Raja Raja Chola — famous for its 66m Vimana, shadowless tower 
+          and the iconic 20-ton monolithic Nandi.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Brihadeeswarar+Temple+Thanjavur')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Vijayanagar Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thanjavur/Vijayanagar-Fort.webp" alt="Vijayanagar Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Vijayanagar Fort</h3>
+        <p>
+          Built by the Nayaks and later expanded by the Marathas — includes the famous Sangeetha Mahal,
+          royal palace ruins and historic towers.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Vijayanagar+Fort+Thanjavur')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Thanjavur Royal Palace -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/thanjavur/Thanjavur-Royal-Palace-400x229.webp" alt="Thanjavur Royal Palace" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Thanjavur Royal Palace</h3>
+        <p>
+          Built by the Nayak Kings — a huge complex with the Queen’s Courtyard, 
+          Sadar Mahal, art galleries and the Saraswathi Mahal Library.
+        </p>
+      </div>
+      <button onclick="window.open('https://www.google.com/maps/search/?api=1&query=Thanjavur+Royal+Palace')" class="btn btn-primary">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+      FOOTER
+========================= -->
+
+<a href="#" class="scrollup">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ariyalur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- TITLE + INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Ariyalur – Land of Chola Heritage & Fossils</h1>
+
+    <p class="lead">
+      Ariyalur is a unique district known for ancient Chola history, fossil-rich landscapes, 
+      and rare archaeological marvels. From million-year-old fossils to majestic temples, 
+      Ariyalur stands as a living museum of Tamil Nadu's past.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE / HERITAGE / FOSSILS / PEOPLE -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏛️ Land of Ancient Cholas</h3>
+    <p class="info-text">
+      Ariyalur was once a prominent region under the Chola Empire. Temples, inscriptions, 
+      and stone carvings reflect the architectural mastery of ancient Tamil civilization.
+    </p>
+
+    <h3 class="sub-heading">🦴 World of Fossils</h3>
+    <p class="info-text">
+      Ariyalur is one of India’s richest fossil sites. Dinosaur fossils, ammonites, and 
+      petrified wood from millions of years ago have been found here.
+    </p>
+
+    <h3 class="sub-heading">🌿 Wildlife & Migratory Birds</h3>
+    <p class="info-text">
+      Karaivetti Bird Sanctuary attracts thousands of migratory birds every winter, 
+      making it a paradise for birdwatchers and photographers.
+    </p>
+
+    <h3 class="sub-heading">⛪ Heritage & Monuments</h3>
+    <p class="info-text">
+      From the majestic Gangaikonda Cholapuram temple to historic fossil sites, Ariyalur 
+      showcases Tamil Nadu’s geological and architectural wonders.
+    </p>
+
+    <h3 class="sub-heading">🌾 People & Lifestyle</h3>
+    <p class="info-text">
+      Ariyalur is peaceful and culturally rooted, known for agriculture, limestone industries, 
+      and traditional Tamil hospitality.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOP PLACES -->
+<section class="section">
+  <div class="container grid">
+
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ariyalur/gangaikonda.jpg" alt="Gangaikonda Cholapuram">
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Gangaikonda Cholapuram</h3>
+        <p>Former Chola capital known for its grand temple and stunning stone carvings.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Gangaikonda+Cholapuram')">
+        View in Maps
+      </button>
+    </article>
+
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ariyalur/fossil.jpg" alt="Ariyalur Fossil Museum">
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Ariyalur Fossil Museum</h3>
+        <p>Rare fossil museum featuring dinosaur bones and petrified wood.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Ariyalur+Fossil+Museum')">
+        View in Maps
+      </button>
+    </article>
+
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ariyalur/Karaivetti.jpg" alt="Karaivetti Bird Sanctuary">
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Karaivetti Bird Sanctuary</h3>
+        <p>Large freshwater wetland attracting many rare migratory bird species.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Karaivetti+Bird+Sanctuary')">
+        View in Maps
+      </button>
+    </article>
+
+    <article class="card">
+      <div class="img-square">
+        <img src="images/ariyalur/VettiyannalurFossilSite.jpg" alt="Vettiyannalur Fossil Site">
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Vettiyannalur Fossil Site</h3>
+        <p>A prehistoric site filled with fossils dating back millions of years.</p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Vettiyannalur+Fossil+Site')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mayiladuthurai | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- Title + Lead -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Mayiladuthurai – Sacred Temples, River Kaveri Grace & Timeless Tamil Culture
+</h1>
+    <p class="lead">
+      A land of divine temples, sacred rivers and ancient Tamil heritage — Mayiladuthurai is a peaceful district filled with cultural energy and spiritual history.
+    </p>
+  </div>
+</section>
+
+<!-- Culture Section -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🕉️ Ancient Temple Heritage</h3>
+    <p class="info-text">
+      Mayiladuthurai is home to legendary temples like Mayuranathaswamy and the grand Thillai Natarajar Temple in nearby Chidambaram.
+      The region reflects thousands of years of Saiva tradition and Tamil architectural brilliance.
+    </p>
+
+    <h3 class="sub-heading">🌊 Rivers & Nature</h3>
+    <p class="info-text">
+      The sacred River Cauvery flows through this district, adding spiritual value and lush green landscapes. 
+      Traditional river ghats and calm rural surroundings give Mayiladuthurai a serene natural charm.
+    </p>
+
+    <h3 class="sub-heading">🎭 Culture & Festivals</h3>
+    <p class="info-text">
+      The district celebrates ancient Tamil festivals with grandeur — especially temple chariots, Navratri rituals, 
+      and traditional cultural events that attract devotees from all over Tamil Nadu.
+    </p>
+
+    <h3 class="sub-heading">🍛 Local Cuisine</h3>
+    <p class="info-text">
+      Known for authentic South Indian flavours — fresh Cauvery river produce, temple prasadam, 
+      pongal meals, and traditional homemade sweets.
+    </p>
+
+    <h3 class="sub-heading">❤️ People & Lifestyle</h3>
+    <p class="info-text">
+      The people of Mayiladuthurai are known for their hospitality, devotion and strong cultural identity. 
+      Life flows peacefully along the riverbanks and temple streets.
+    </p>
+
+  </div>
+</section>
+
+<!-- Places Grid -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Thillai Natarajar Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/mayiladuthurai/thillai-nataraja-temple.jpg" alt="Thillai Natarajar Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Thillai Natarajar Temple (Chidambaram)</h3>
+        <p>
+          One of the most important Shiva temples in India — Lord Shiva as Nataraja, the Cosmic Dancer. 
+          A spiritual and architectural marvel.
+        </p>
+      </div>
+      <button class="btn btn-primary" 
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Thillai+Nataraja+Temple+Chidambaram')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Mayuranathaswamy Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/mayiladuthurai/mayuranathaswamy.jpg" alt="Mayuranathaswamy Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Mayuranathaswamy Temple</h3>
+        <p>
+          A 2000+ year old Shiva temple — where Goddess Parvati took the form of a peacock (Mayil) 
+          to worship Lord Shiva. A sacred spiritual destination.
+        </p>
+      </div>
+      <button class="btn btn-primary" 
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Mayuranathaswamy+Temple+Mayiladuthurai')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

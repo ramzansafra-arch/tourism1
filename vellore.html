@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vellore | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- INTRO SECTION -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Vellore – The Fort City of Tamil Nadu</h1>
+    <p class="lead">
+      Vellore is a perfect blend of royal heritage, spiritual grandeur, natural beauty and modern educational excellence. 
+      Known for the mighty Vellore Fort, the Golden Temple, forest valleys and world-renowned institutions, 
+      Vellore is one of Tamil Nadu’s most diverse and historic districts.
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT VELLORE -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏰 Ancient Kingdoms & Royal Heritage</h3>
+    <p class="info-text">
+      Vellore has seen the rise of the Cholas, Pallavas, Vijayanagara kings, Marathas and the British. 
+      The iconic Vellore Fort stands as a symbol of this powerful history.
+    </p>
+
+    <h3 class="sub-heading">🛕 Spiritual Destination</h3>
+    <p class="info-text">
+      The district is home to the famous <b>Sripuram Golden Temple</b>, one of India’s most beautifully crafted spiritual sites. 
+      Peaceful churches, heroic temples and serene villages create a divine atmosphere.
+    </p>
+
+    <h3 class="sub-heading">🌳 Nature, Wildlife & Valleys</h3>
+    <p class="info-text">
+      From Amirthi forest trails to Yelagiri (nearby region), Vellore offers greenery, waterfalls and calm escapes into nature.
+    </p>
+
+    <h3 class="sub-heading">🎓 Education & Modern Development</h3>
+    <p class="info-text">
+      VIT University and CMC Hospital make Vellore an internationally known city for education, science and medicine.
+    </p>
+
+    <h3 class="sub-heading">🍛 Cuisine & Culture</h3>
+    <p class="info-text">
+      Vellore’s food is delicious — spicy non-veg dishes, traditional vegetarian meals, street snacks and famous sweets.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOURIST PLACES -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Golden Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/vellore/golden temple.jpg" alt="Golden Temple Vellore" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Sri Lakshmi Narayani Golden Temple</h3>
+      <p>
+        A stunning temple covered fully in gold — surrounded by peaceful greenery and spiritual pathways.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Golden+Temple+Vellore')">View in Maps</button>
+    </article>
+
+    <!-- Vellore Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/vellore/vellore fort.jpg" alt="Vellore Fort" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Vellore Fort</h3>
+      <p>
+        16th-century stone fort built by Vijayanagara kings — a masterpiece with a moat, temples and history museum.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Vellore+Fort')">View in Maps</button>
+    </article>
+
+    <!-- Assumption Cathedral -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/vellore/Assumption Cathedral church.jpg" alt="Assumption Cathedral" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Assumption Cathedral</h3>
+      <p>
+        One of the oldest and most peaceful churches in Vellore — beautiful architecture and serene prayer space.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Assumption+Cathedral+Vellore')">View in Maps</button>
+    </article>
+    
+    <!-- Amirthi -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/vellore/amirthi6.jpg" alt="Amirthi Zoological Park" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Amirthi Zoological Park</h3>
+      <p>
+        A forest getaway — small waterfalls, walking trails, wildlife spotting and a perfect picnic location.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Amirthi+Zoological+Park')">View in Maps</button>
+    </article>
+
+    <!-- Science Centre -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/vellore/district science center.jpg" alt="District Science Centre" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">District Science Centre</h3>
+      <p>
+        A fun and educational place — interactive science exhibits, astronomy shows and student-friendly displays.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=District+Science+Centre+Vellore')">View in Maps</button>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

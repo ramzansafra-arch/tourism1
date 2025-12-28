@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Villupuram | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Villupuram</h1>
+    <p class="lead">
+      A district filled with ancient fortresses, sacred temples, lush countryside, and peaceful lakes — 
+      Villupuram is a perfect blend of Tamil heritage and natural beauty.
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏰 History & Heritage</h3>
+    <p class="info-text">
+      Villupuram is one of Tamil Nadu’s oldest regions, ruled by Cholas, Vijayanagara kings and Nayaks. 
+      The iconic Gingee Fort — known as the “Troy of the East” — reflects this glorious heritage.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Sacred Sites</h3>
+    <p class="info-text">
+      From ancient Perumal temples to hilltop shrines, Villupuram is a hub of spiritual culture and traditional Dravidian architecture.
+    </p>
+
+    <h3 class="sub-heading">🌿 Nature & Lakes</h3>
+    <p class="info-text">
+      Villupuram is home to peaceful water bodies, green landscapes, dams and rural beauty — 
+      making it perfect for relaxation and scenic drives.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Flavours</h3>
+    <p class="info-text">
+      The district offers traditional Tamil cuisine, countryside-style meals, freshly made snacks and authentic temple prasadams.
+    </p>
+
+  </div>
+</section>
+
+<!-- PLACES SECTION -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Gingee Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/viluppuram/gingee.webp" alt="Gingee Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Gingee Fort</h3>
+        <p>
+          One of India’s toughest surviving forts — a massive hill fortress built by Cholas & strengthened by Nayaks. 
+          Known as the “Troy of the East.”
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Gingee+Fort+Villupuram')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Veedur Dam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/viluppuram/veedur dam.jpg" alt="Veedur Dam" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Veedur Dam</h3>
+        <p>
+          A calm and scenic reservoir surrounded by nature — perfect for evening walks and peaceful relaxation.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Veedur+Dam')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Ulaganatha Perumal Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/viluppuram/ulaganatha perumal temple.jpg" alt="Ulaganatha Perumal Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Ulaganatha Perumal Temple</h3>
+        <p>
+          Ancient Vishnu temple at Tirukoliyur — one of the sacred Divya Desams, known for its divine history & peaceful atmosphere.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Ulaganatha+Perumal+Temple+Villupuram')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Venkataramana Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/viluppuram/venkataraman.jpg" alt="Arulmigu Venkataramana Temple" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Arulmigu Venkataramana Temple</h3>
+        <p>
+          Built during the Nayak rule — this historic Vishnu temple is located near Gingee Fort and showcases beautiful carvings.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Arulmigu+Venkataramana+Temple+Gingee')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dharmapuri | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- TITLE + LEAD -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Dharmapuri – A Land of Hills, Heritage & Waterfalls</h1>
+    <p class="lead">
+      Dharmapuri is a stunning blend of forests, waterfalls, ancient temples, tribal culture,
+      and mountain landscapes — a perfect nature retreat in Tamil Nadu.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE / NATURE / HISTORY SECTIONS -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">⛰️ Hill Views & Nature Trails</h3>
+    <p class="info-text">
+      Dharmapuri is surrounded by scenic hill ranges like Vytla Hills, lush green forests, deep valleys, 
+      and cool breeze — making it one of Tamil Nadu’s most peaceful nature districts.
+    </p>
+
+    <h3 class="sub-heading">🏛️ Ancient History & Temples</h3>
+    <p class="info-text">
+      The region has strong ties to the legendary Adhiyaman dynasty and ancient Tamil civilization.
+      Temples like Theerthamalai showcase 2000+ years of spiritual heritage.
+    </p>
+
+    <h3 class="sub-heading">🌊 Waterfalls & Rivers</h3>
+    <p class="info-text">
+      The mighty Hogenakkal Falls — often called "Niagara of South India" — is the heart of Dharmapuri’s tourism.
+      The Kaveri river flows through the district creating scenic landscapes.
+    </p>
+
+    <h3 class="sub-heading">🌿 Wildlife & Forests</h3>
+    <p class="info-text">
+      From reserve forests to hill viewpoints, Dharmapuri is home to rich flora, fauna, 
+      tribal lifestyles and untouched natural beauty.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Lifestyle</h3>
+    <p class="info-text">
+      Traditional Tamil dishes, fresh local produce, village culture and warm people 
+      make Dharmapuri an authentic rural experience.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOP DESTINATIONS GRID -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Adhiyaman Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/dharmapuri/adhiyaman.jpg" alt="Adhiyaman Fort / Memorial" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Adhiyaman Fort & Memorial</h3>
+      <p>
+        An ancient historical site linked with the legendary King Adhiyaman — one of Tamilakam’s earliest rulers.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Adhiyaman+Fort+Dharmapuri')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Vytla Hills -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/dharmapuri/vytla1.jpeg" alt="Vytla Hills" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Vytla Hills</h3>
+      <p>
+        Known as the “Mini Ooty” of Dharmapuri — mist, mountains and breathtaking viewpoints everywhere.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Vytla+Hills+Dharmapuri')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Panchapalli Dam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/dharmapuri/panchapallidam.webp" alt="Panchapalli Dam" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Panchapalli Dam</h3>
+      <p>
+        A scenic reservoir with green hill surroundings — ideal for family trips, photography and picnics.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Panchapalli+Dam')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Theerthamalai Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/dharmapuri/therthamalai.webp" alt="Theerthamalai Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Theerthamalai Temple</h3>
+      <p>
+        A sacred hill temple over 2000 years old — believed to be visited by Lord Rama after the war with Ravana.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Theerthamalai+Temple')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Hogenakkal Falls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/dharmapuri/hogenakkal.webp" alt="Hogenakkal Falls" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Hogenakkal Falls</h3>
+      <p>
+        Famous as the "Niagara of South India" — breathtaking waterfalls, coracle rides, and scenic river canyons.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Hogenakkal+Falls+Dharmapuri')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

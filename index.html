@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LAND OF TAMILS</title>
+  <link rel="stylesheet" href="Tourism.css" />  
+
+  <!-- Icons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Bacasime+Antique&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#">LAND OF TAMILS</a>
+
+      <button class="hamburger" aria-label="Open Menu" aria-controls="nav" aria-expanded="false">
+        <ion-icon name="menu-outline"></ion-icon>
+      </button>
+
+      <nav id="nav" class="nav">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a id="signupBtn" href="form.html" class="btn btn-outline">Sign Up</a>
+        <a id="logoutBtn" class="btn btn-outline" style="display:none;">Logout</a>
+
+        <span id="userName" style="font-weight:bold;color:#006060;"></span>
+
+      </nav>
+    </div>
+  </header>
+
+<section class="hero">
+  <div class="container hero-grid-3">
+
+    <img src="images/circle_fixed.png" class="hero-img" />
+
+    <div class="hero-text">
+      <h1>Discover Tamil Nadu</h1>
+      <p class="lead">
+        Tamil Nadu is the land of ancient Tamil civilization — one of the oldest living cultures in the world.
+        The state is known for its classical Tamil language, magnificent temple architecture, rock-cut caves,
+        silk weaving traditions, Bharatanatyam dance, Carnatic music, and exquisite bronze sculptures.
+        From spiritual cities and timeless heritage sites to mountains, beaches, waterfalls and wildlife,
+        Tamil Nadu offers a journey of culture, nature and history — all in one place.
+      </p>
+    </div>
+
+    <img src="images/Tamil_Nadu_district_map[1].svg" class="hero-img" />
+
+  </div>
+</section>
+
+
+  <!-- Top 12 Districts -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Top Destinations</h2>
+
+      <div class="grid">
+        <!-- 1 Chennai -->
+        <article class="card">
+          <a href="chennai.html" class="img-square">
+            <img src="images/chennai/chennai1.jpg" alt="Chennai Marina Beach" loading="lazy" />
+          </a>
+          <h3 class="card-title">Chennai</h3>
+        </article>
+
+        <!-- 2 Coimbatore -->
+        <article class="card">
+          <a href="cbe.html" class="img-square">
+            <img src="images/cbe/coimbatore.webp" alt="Coimbatore Western Ghats view" loading="lazy" />
+          </a>
+          <h3 class="card-title">Coimbatore</h3>
+        </article>
+
+        <!-- 3 Madurai -->
+        <article class="card">
+          <a href="madurai.html" class="img-square">
+            <img src="images/madurai/madurai.webp" alt="Madurai Meenakshi Amman Temple" loading="lazy" />
+          </a>
+          <h3 class="card-title">Madurai</h3>
+        </article>
+
+        <!-- 4 The Nilgiris -->
+        <article class="card">
+          <a href="nilgiri.html" class="img-square">
+            <img src="images/nilgiri/nilgiri.webp" alt="The Nilgiris hills" loading="lazy" />
+          </a>
+          <h3 class="card-title"> Nilgiris</h3>
+        </article>
+
+        <!-- 5 Kanyakumari -->
+        <article class="card">
+          <a href="kanyakumari.html" class="img-square">
+            <img src="images/kanyakumari/kanyakumari.webp" alt="Kanyakumari sunrise at Vivekananda Rock" loading="lazy" />
+          </a>
+          <h3 class="card-title">Kanyakumari</h3>
+        </article>
+
+        <!-- 6 Vellore -->
+        <article class="card">
+          <a href="vellore.html" class="img-square">
+            <img src="images/vellore/vellore.jpg" alt="Vellore Fort" loading="lazy" />
+          </a>
+          <h3 class="card-title">Vellore</h3>
+        </article>
+
+        <!-- 7 Tiruchirappalli -->
+        <article class="card">
+          <a href="thiruchy.html" class="img-square">
+            <img src="images/thiruchy/thiruchirapalli.webp" alt="Rockfort Temple at Tiruchirappalli" loading="lazy" />
+          </a>
+          <h3 class="card-title">Tiruchirappalli</h3>
+        </article>
+
+        <!-- 8 Thanjavur -->
+        <article class="card">
+          <a href="thanjavur.html" class="img-square">
+            <img src="images/thanjavur/thanjavur.jpg" alt="Brihadisvara Temple at Thanjavur" loading="lazy" />
+          </a>
+          <h3 class="card-title">Thanjavur</h3>
+        </article>
+
+        <!-- 9 Erode -->
+        <article class="card">
+          <a href="erode.html" class="img-square">
+            <img src="images/erode/erode.jpg" alt="Erode landscape" loading="lazy" />
+          </a>
+          <h3 class="card-title">Erode</h3>
+        </article>
+
+        <!-- 10 Salem -->
+        <article class="card">
+          <a href="salem.html"class="img-square">
+            <img src="images/salem/salem.jpg" alt="Salem hills" loading="lazy" />
+          </a>
+          <h3 class="card-title">Salem</h3>
+        </article>
+
+        <!-- 11 Dindigul -->
+        <article class="card">
+          <a href="dindigul.html" class="img-square">
+            <img src="images/dindigul/dindigul.jpg" alt="Dindigul fort" loading="lazy" />
+          </a>
+          <h3 class="card-title">Dindigul</h3>
+        </article>
+
+        <!-- 12 Tirunelveli -->
+        <article class="card">
+          <a href="thirunelveli.html" class="img-square">
+            <img src="images/thirunelveli/thirunelveli.jpg" alt="Tirunelveli Nellaiappar Temple" loading="lazy" />
+          </a>
+          <h3 class="card-title">Tirunelveli</h3>
+        </article>
+      </div>
+
+  <div class="view-districts-wrapper" style="text-align:center; margin-top:24px;">
+  <a class="btn btn-primary" href="districts.html">View All Districts</a>
+</div>
+
+  </section>
+
+ <!-- About -->
+<section id="about" class="section section-muted">
+  <div class="container about-grid">
+
+<div class="about-media" style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+  <div style="width:210px; height:130px; overflow:hidden; border-radius:14px;">
+    <img src="images/agri1.jpg" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+
+  <div style="width:210px; height:130px; overflow:hidden; border-radius:14px;">
+    <img src="images/agri.jpg" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+
+  <div style="width:210px; height:130px; overflow:hidden; border-radius:14px;">
+    <img src="images/agri2.jpg" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+  <div style="width:210px; height:130px; overflow:hidden; border-radius:14px;">
+    <img src="images/agri3.webp" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+   <div style="width:210px; height:130px; overflow:hidden; border-radius:14px;">
+    <img src="images/paddy.jpeg" style="width:100%; height:100%; object-fit:cover;">
+  </div>
+</div>
+
+
+    <div>
+      <h2 class="section-title">About</h2>
+
+      <p style="font-size:1.1rem; margin-bottom:14px;">
+       From the Sangam Age to the mighty empires of the Cholas, Cheras, Pandyas and Pallavas —
+  Tamil Nadu has shaped Indian history, sea trade, architecture, bronze art and temple sciences.
+  The Cholas led great naval expeditions and built iconic monuments like the Brihadeeswarar Temple.
+</p>
+
+      <p style="font-size:1.08rem; margin-bottom:14px;">
+       Agriculture has always been the backbone of Tamil society — rice, millet, sugarcane, cotton,
+  banana and coconut have been grown here for generations. Ancient irrigation systems like
+  tanks, lakes and channels created by kings supported farmers and villages for centuries.
+</p>
+
+      <ul style="margin-left:18px; margin-top:14px; line-height:1.6;">
+        <li>Hidden hill stations in Western & Eastern Ghats</li>
+        <li>World famous ancient heritage temples</li>
+        <li>Pristine beaches with sunrise and sunsets</li>
+        <li>Forest trails, waterfalls & wildlife reserves</li>
+      </ul>
+
+      <p style="font-size:1.08rem; margin-top:16px;">
+     Tamil Nadu is also rich in classical arts — Bharatanatyam, Carnatic music, Silambam, Kolam,
+  Kanchipuram silk weaving and temple bronze casting are globally celebrated.
+</p>
+
+    <p style="font-size:1.08rem; margin-top:16px;"></p>
+  Today, Tamil Nadu beautifully blends tradition and technology — with modern cities,
+  heritage towns, hill stations, beaches and forests — creating a complete cultural experience
+  for every traveller.
+</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact -->
+<section id="contact" class="section section-muted">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+
+    <form action="mailto:ramzansafra@gmail.com" method="post" enctype="text/plain"
+      style="max-width:500px;margin:auto;background:rgba(255,255,255,0.65);padding:20px;border-radius:16px;backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.08);">
+
+      <label style="font-weight:600;">Your Name</label>
+      <input type="text" name="Name" placeholder="Enter your name" required
+        style="width:100%;padding:10px;border:1px solid #b2d9d8;border-radius:10px;margin:6px 0 12px;">
+
+      <label style="font-weight:600;">Your Email</label>
+      <input type="email" name="Email" placeholder="Enter your email" required
+        style="width:100%;padding:10px;border:1px solid #b2d9d8;border-radius:10px;margin:6px 0 12px;">
+
+      <label style="font-weight:600;">Message</label>
+      <textarea name="Message" placeholder="Type your feedback..." required rows="4"
+        style="width:100%;padding:10px;border:1px solid #b2d9d8;border-radius:10px;margin:6px 0 18px;"></textarea>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:12px;font-size:18px;">
+        Send Feedback
+      </button>
+    </form>
+
+  </div>
+</section>
+  <!-- Scroll to Top -->
+  <a href="#" class="scrollup" aria-label="Scroll to top">
+    <ion-icon name="arrow-up-circle"></ion-icon>
+  </a>
+
+  <!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col">
+      <h3 class="footer-title">LAND OF TAMILS</h3>
+      <p class="footer-text">
+        Celebrating the heritage, culture, temples, food, art and nature of Tamil Nadu.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-heading">Quick Links</h4>
+      <a href="#" class="footer-link">Home</a>
+      <a href="#about" class="footer-link">About</a>
+      <a href="#contact" class="footer-link">Contact</a>
+      <a href="districts.html" class="footer-link">All Districts</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-heading">Built By</h4>
+      <p class="footer-text">ramzan safra</p>
+      <p class="footer-text">&copy; <span id="year"></span> All Rights Reserved</p>
+    </div>
+
+  </div>
+</footer>
+
+
+
+<script>
+
+  // get user name from localStorage
+  const name = localStorage.getItem("loggedUserName");
+ 
+
+  if(name && name !== "undefined" && name !== "") {
+      document.getElementById("userName").innerText = "Hi, " + name;
+      document.getElementById("signupBtn").style.display = "none";
+      document.getElementById("logoutBtn").style.display="inline-block";
+  } else {
+      document.getElementById("userName").style.display = "none";
+  }
+
+  // logout
+  document.getElementById("logoutBtn").addEventListener("click", ()=>{
+     localStorage.removeItem("loggedUserName");
+     window.location="login.html";
+  });
+
+  // YEAR SET
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // HAMBURGER MENU
+  const btn = document.querySelector('.hamburger');
+  const nav = document.getElementById('nav');
+
+  btn.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    btn.innerHTML = isOpen
+      ? '<ion-icon name="close-outline"></ion-icon>'
+      : '<ion-icon name="menu-outline"></ion-icon>';
+  });
+
+</script>
+
+ 
+</body>
+</html>

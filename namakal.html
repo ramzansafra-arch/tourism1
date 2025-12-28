@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Namakkal | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- Title + Lead -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Namakkal - Land of Mystical Hills & Ancient Heritage</h1>
+    <p class="lead">
+      Namakkal is home to mystical hill ranges, legendary temples, ancient forts and untouched natural beauty.  
+      Kolli Hills here is one of Tamil Nadu’s most iconic mountain destinations.
+    </p>
+  </div>
+</section>
+
+<!-- Culture / Nature / Food / People -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">⛰️ Hills, Valleys & Nature Trails</h3>
+    <p class="info-text">
+      Namakkal is known for its serene landscapes, deep green valleys and mist-covered mountains.  
+      Kolli Hills, with its famous 70 hairpin bends, is a paradise for trekkers and nature lovers.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Ancient Heritage</h3>
+    <p class="info-text">
+      The district is filled with historic temples including Namakkal Anjaneyar Temple and Narasimha Swamy Temple,  
+      both located within the massive ancient rock structure.
+    </p>
+
+    <h3 class="sub-heading">🏰 Rock Fort Legacy</h3>
+    <p class="info-text">
+      Namakkal Rock Fort stands atop a 200-foot monolithic rock — a powerful symbol of Tamil history and ancient defence architecture.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Specialities</h3>
+    <p class="info-text">
+      Namakkal is famous for fresh poultry products, traditional Kongu-style food, millet dishes, and simple home-style Tamil meals.
+    </p>
+
+    <h3 class="sub-heading">❤️ People & Culture</h3>
+    <p class="info-text">
+      The people of Namakkal are known for their simplicity, hospitality and strong cultural roots.  
+      The region has a calm lifestyle surrounded by nature.
+    </p>
+
+  </div>
+</section>
+
+<!-- Places Grid -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Kolli Hills -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/namakal/kolli.jpg" alt="Kolli Hills" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Kolli Hills</h3>
+        <p>
+          A major hill range of the Eastern Ghats — known for waterfalls, trekking, hairpin bends and panoramic green views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Kolli+Hills')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Seeku Parai -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/namakal/seekuparai.jpg" alt="Seeku Parai View Point" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Seeku Parai View Point</h3>
+        <p>
+          A magical sunset point — peaceful winds, misty hills and breathtaking valley views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Seeku+Parai+View+Point')">
+        View in Google Maps
+      </button>
+    </article>
+
+    <!-- Selur View Point -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/namakal/selur.jpg" alt="Selur View Point" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Selur View Point</h3>
+        <p>
+          A peaceful high-altitude viewpoint in Kolli Hills — perfect for photography and nature lovers.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Selur+View+Point+Kolli+Hills')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Namakkal Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/namakal/namkalFort.jpg" alt="Namakkal Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Namakkal Rock Fort</h3>
+        <p>
+          A historic fort built on a single giant rock — a major architectural and cultural landmark of Namakkal.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Namakkal+Fort')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- Scroll Up -->
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

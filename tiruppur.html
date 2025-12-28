@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiruppur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+        INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Tiruppur – The Knitwear Capital of India</h1>
+    <p class="lead">
+      Tiruppur is one of India’s biggest textile hubs and a global export powerhouse. Beyond industry,
+      the district is blessed with temples, wildlife zones, waterfalls and peaceful village landscapes.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+        ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🧵 Global Textile & Export Hub</h3>
+    <p class="info-text">
+      Tiruppur supplies more than 90% of India’s cotton knitwear exports. Known for thousands of
+      garment factories, dyeing units, and world-class manufacturing — it stands as a major economic
+      engine of Tamil Nadu.
+    </p>
+
+    <h3 class="sub-heading">🌄 Nature, Hills & Wildlife</h3>
+    <p class="info-text">
+      Udumalpet region offers scenic Western Ghats views, tiger reserves, elephant corridors,
+      waterfalls, dams and beautiful green landscapes.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Heritage</h3>
+    <p class="info-text">
+      Historic temples like Avinashi Lingeshwarar and Perumal temples reflect ancient Tamil architecture
+      and rich cultural traditions.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Specialties</h3>
+    <p class="info-text">
+      Tiruppur is known for Kongu Nadu cuisine — arisi paruppu sadam, kola urundai, mutton chukka,
+      palm jaggery sweets, fresh coconut-based dishes and farm-fresh vegetables.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+      TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Avinashi Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruppur/avinashi.jpg" alt="Avinashi Lingeshwarar Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Avinashi Lingeshwarar Temple</h3>
+      <p>
+        A historic Shiva temple known for exquisite sculptures and the ancient legend “Pittukkku Mann Sumandha Kadhai”.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Avinashi+Lingeshwarar+Temple')">View in Maps</button>
+    </article>
+
+    <!-- Panchalinga Waterfalls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruppur/panchalinga.avif" alt="Panchalinga Waterfalls" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Panchalinga Waterfalls</h3>
+        <p>
+          A hidden gem near Udumalpet — surrounded by misty Western Ghat mountains and lush forest trails.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Panchalinga+Waterfalls+Udumalaipettai')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Anamalai Tiger Reserve -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruppur/anamalai.jpg" alt="Anamalai Tiger Reserve" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Anamalai Tiger Reserve</h3>
+      <p>
+        A major wildlife hotspot near Udumalpet — home to tigers, elephants, leopards, deer, gaur and thousands of bird species.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Anamalai+Tiger+Reserve+Udumalpet')">View in Maps</button>
+    </article>
+
+    <!-- Amaravathi Dam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruppur/amaravathi.jpg" alt="Amaravathi Dam" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Amaravathi Dam</h3>
+      <p>
+        A scenic reservoir near Udumalpet — popular for picnics, lake views, bird watching and the famous crocodile farm.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps?q=Amaravathi+Dam+Udumalpet')">View in Maps</button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+          FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

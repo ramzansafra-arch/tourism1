@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tirupattur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+        INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Tirupattur – Gateway to Yelagiri Hills</h1>
+    <p class="lead">
+      One of Tamil Nadu’s newest districts, Tirupattur is blessed with hill ranges, waterfalls,
+      forests, temples and quiet rural landscapes. Known as a peaceful weekend destination with
+      pleasant climate and natural beauty.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+        ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">⛰️ Hill Regions & Cool Climate</h3>
+    <p class="info-text">
+      Tirupattur is home to the famous Yelagiri Hills, a calm mini hill station surrounded by 
+      orchards, coffee estates and lakes. Its cool weather makes it a perfect escape from city life.
+    </p>
+
+    <h3 class="sub-heading">🌿 Nature, Waterfalls & Treks</h3>
+    <p class="info-text">
+      The district is filled with trekking trails, forest routes, monsoon waterfalls and untouched
+      mountain viewpoints. Perfect for nature lovers and hikers.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temples & Traditions</h3>
+    <p class="info-text">
+      From hilltop Murugan temples to ancient village shrines, Tirupattur showcases deep Tamil 
+      spiritual heritage combined with scenic landscapes.
+    </p>
+
+    <h3 class="sub-heading">🍛 Local Food & Specialties</h3>
+    <p class="info-text">
+      Traditional Tamil meals, fresh mountain honey, homemade chocolates, jackfruit items, 
+      and Yelagiri-style snacks are popular in this region.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+        TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Yelagiri Hills -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tirupattur/Yelagiri.jpg" alt="Yelagiri Hills" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Yelagiri Hills</h3>
+      <p>
+        A peaceful mini hill station at 1100m height — boating, trekking, coffee estates and
+        scenic valley viewpoints everywhere.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Yelagiri+Hills')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Jalagamparai Falls -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tirupattur/jalagamparai.jpg" alt="Jalagamparai Waterfalls" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Jalagamparai Waterfalls</h3>
+      <p>
+        A seasonal but stunning waterfall flowing through mountain rocks — best visited right
+        after the monsoon season.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Jalagamparai+Waterfalls')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Velavan Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tirupattur/velavan.jpg" alt="Velavan Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Velavan Temple</h3>
+      <p>
+        Peaceful hilltop Murugan temple offering beautiful valley views — popular spiritual 
+        landmark of Yelagiri.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Velavan+Temple+Yelagiri')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+          FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

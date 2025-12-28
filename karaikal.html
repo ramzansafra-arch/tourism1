@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karaikal | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">TN TOURISM</a>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Karaikal</h1>
+    <p class="lead">
+      A beautiful coastal town located along the Bay of Bengal — famous for clean beaches, peaceful temples and French-influenced colonial heritage.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid">
+
+    <!-- Karaikal Beach -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karaikal/karaikal beach.webp" alt="Karaikal Beach" />
+      </div>
+      <div class="card-content">
+      
+      <h3 class="card-title">Karaikal Beach</h3>
+      <p>
+        One of the best natural beaches on the east coast — peaceful waves, golden sand and stunning sunrise views.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Karaikal+Beach')">View in Google Maps</button>
+    </article>
+
+    <!-- Our Lady of Angels Church -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karaikal/angle church.jpg" alt="Our Lady of Angels Church" />
+      </div>
+      <div class="card-content">
+
+      <h3 class="card-title">Our Lady of Angels Church</h3>
+      <p>
+        A historic French-built church known for its white architecture, peaceful atmosphere and beautiful interior.
+      </p></div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Puducherry')">View in Maps</button>
+    </article>
+
+    <!-- Karaikal Ammaiyar Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karaikal/karaikal amaiyar.jpg" alt="Karaikal Ammaiyar Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Karaikal Ammaiyar Temple</h3>
+      <p>
+        Dedicated to Goddess Punithavathi — one of the 63 Nayanmars. A powerful and ancient temple located in the heart of Karaikal town.
+      </p>
+    </div>
+      <button class="btn btn-primary" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Karaikal+Ammaiyar+Temple')">View in Maps</button>
+    </article>
+    <!-- Tharangambadi (Tranquebar) -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/karaikal/Tharangambadi-Tranquebar-Tamil-Nadu.webp" alt="Tranquebar / Tharangambadi" />
+      </div>
+      <div class="card-content">
+
+      <h3 class="card-title">Tharangambadi (Tranquebar)</h3>
+      <p>
+        A stunning coastal heritage town once ruled by the Danish — Fort Dansborg, colonial streets and calm sea make this an unforgettable historic beach town near Karaikal.
+      </p></div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Tharangambadi+Fort+Dansborg')">
+        View in Maps
+      </button>
+    </article>
+  
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

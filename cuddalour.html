@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cuddalore | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- TITLE + INTRO -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Cuddalore – Coastal Beauty of Tamil Nadu</h1>
+    <p class="lead">
+      Calm beaches, ancient forts, mangroves, backwaters and peaceful lakes — 
+      Cuddalore is one of Tamil Nadu’s most underrated travel gems.
+      A perfect mix of nature, history, and quiet coastal life.
+    </p>
+  </div>
+</section>
+
+<!-- CULTURE / HERITAGE / NATURE -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🌊 Beautiful Coastline</h3>
+    <p class="info-text">
+      Cuddalore is home to long stretches of clean beaches like Silver Beach and 
+      Paradise Beach (near Puducherry). The coastline is calm, scenic and ideal 
+      for relaxing sunrise and sunset views.
+    </p>
+
+    <h3 class="sub-heading">🌿 Mangroves & Backwaters</h3>
+    <p class="info-text">
+      The world-famous Pichavaram Mangrove Forest — one of the largest mangrove 
+      ecosystems globally — lies in Cuddalore district. Boating through narrow,
+      shaded water tunnels is a must-experience adventure.
+    </p>
+
+    <h3 class="sub-heading">🏛️ Colonial History</h3>
+    <p class="info-text">
+      Cuddalore holds remnants of British, French and Nawab-era settlements.
+      Fort St. David and its history played a major role in colonial India.
+    </p>
+
+    <h3 class="sub-heading">🕊️ Nature & Wildlife</h3>
+    <p class="info-text">
+      From Bahour Lake’s migratory birds to backwater ecosystems, Cuddalore is 
+      a serene nature hub with peaceful landscapes.
+    </p>
+
+    <h3 class="sub-heading">🍤 Food & Coastal Lifestyle</h3>
+    <p class="info-text">
+      The district is famous for seafood, traditional Tamil coastal dishes,
+      friendly people, and a laid-back lifestyle.
+    </p>
+
+  </div>
+</section>
+
+<!-- TOP DESTINATIONS -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Silver Beach -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cuddalore/silver beach.jpg" alt="Silver Beach" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Silver Beach</h3>
+        <p>
+          One of the longest beaches on the Coromandel Coast — peaceful, clean and perfect for evening walks.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Silver+Beach+Cuddalore')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Bahour Lake -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cuddalore/bahour.jpg" alt="Bahour Lake" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Bahour Lake</h3>
+        <p>
+          A peaceful wetland known for many species of migratory birds — great for nature lovers.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Bahour+Lake')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Pichavaram Mangrove Forest -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cuddalore/pichavaram.jpg" alt="Pichavaram Mangrove Forest" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Pichavaram Mangrove Forest</h3>
+        <p>
+          One of the world’s largest mangrove forests. Boating here is a thrilling and unique experience.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Pichavaram+Mangrove+Forest')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Fort St. David -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/cuddalore/st.david.jpg" alt="Fort St. David" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Fort St. David</h3>
+        <p>
+          A historic British fort built near the coastline — an iconic colonial landmark of Cuddalore.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Fort+St+David+Cuddalore')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

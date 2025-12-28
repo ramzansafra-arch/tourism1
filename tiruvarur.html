@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiruvarur | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- =========================
+      INTRO SECTION
+========================= -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Tiruvarur – Birthplace of Carnatic Music & Temple Heritage</h1>
+    <p class="lead">
+      Tiruvarur is one of the oldest cultural centers of Tamil Nadu — the birthplace of the Carnatic music
+      Trinity, home to the majestic Thyagaraja Temple, and famous for the world’s largest temple chariot.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+      ABOUT SECTION
+========================= -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🎶 Birthplace of Carnatic Music Legends</h3>
+    <p class="info-text">
+      Tiruvarur is the hometown of the legendary Carnatic Trinity — Tyagaraja, Muthuswami Dikshitar,
+      and Syama Sastri. Their compositions define the very soul of Indian classical music.
+    </p>
+
+    <h3 class="sub-heading">🛕 Temple Town of Ancient Tamil Civilisation</h3>
+    <p class="info-text">
+      The Thyagaraja Temple is one of the grandest Shiva temples with huge gopurams,
+      massive corridors, sacred shrines, and a colossal temple chariot festival celebrated annually.
+    </p>
+
+    <h3 class="sub-heading">🌊 Sacred Tanks & Ancient Water Engineering</h3>
+    <p class="info-text">
+      Kamalalayam, the temple tank of Tiruvarur, is one of the **largest temple tanks in India** — proving the
+      advanced water management of ancient Tamil kingdoms.
+    </p>
+
+    <h3 class="sub-heading">🎭 Music, Dance & Temple Festivals</h3>
+    <p class="info-text">
+      Tiruvarur is known for classical performances, Nadaswaram concerts, and elaborate temple
+      processions that celebrate Tamil spiritual tradition.
+    </p>
+
+    <h3 class="sub-heading">🍛 Food & Local Culture</h3>
+    <p class="info-text">
+      The region is known for traditional Tamil vegetarian cuisine, temple prasadam, and ancient
+      agraharam-style settlements around the temple.
+    </p>
+
+  </div>
+</section>
+
+<!-- =========================
+      TOURIST PLACES
+========================= -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Thyagaraja Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruvarur/Thyagaraja Temple.jpg" alt="Thyagaraja Temple Tiruvarur" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Thyagaraja Temple</h3>
+      <p>
+        One of Tamil Nadu’s grandest Shiva temples — famous for the **world’s largest wooden temple chariot**,
+        Tamil inscriptions, and centuries-old rituals.
+      </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Thyagaraja+Temple+Tiruvarur')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Thiruvarur Lake -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruvarur/Thiruvarur Lake.jpg" alt="Tiruvarur Lake" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Kamalalayam Tank</h3>
+      <p>
+        One of India’s biggest temple tanks — peaceful walkway, scenic reflections and perfect for evening relaxation.
+      </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Tiruvarur+Lake')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Koothanur Saraswathi Temple -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/tiruvarur/Koothanur-Saraswathi-Temple.jpg" alt="Koothanur Saraswathi Temple" />
+      </div>
+      <div class="card-content">
+      <h3 class="card-title">Koothanur Saraswathi Temple</h3>
+      <p>
+        The only major temple for Goddess Saraswathi in Tamil Nadu — especially crowded during Vijayadasami & Ayudha Pooja.
+      </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Koothanur+Saraswathi+Temple')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========================
+      FOOTER
+========================= -->
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

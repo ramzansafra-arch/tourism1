@@ -1,0 +1,334 @@
+/* Fonts already imported via <link> in HTML */
+:root{
+  --bg:#f7fbfd;
+  --text:#073b3a;
+  --muted:#335c67;
+  --accent:#00a6a6;
+  --accent-2:#007f7f;
+  --card:#ffffffcc;
+  --ring:rgba(0,166,166,0.25);
+  --shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  margin:0;
+  /*background: var(--bg) url("images/sky.jpg") no-repeat center/cover fixed;*/
+  color:var(--text);
+  font-family: 'Cinzel', serif;
+  line-height:1.5;
+}
+
+/* Container */
+.container{
+  width:min(1100px, 92%);
+  margin-inline:auto;
+}
+
+/* Header / Navbar  (GLASS EFFECT) */
+.header{
+  position:sticky; top:0; width:100%; z-index:999;
+  backdrop-filter: blur(14px);
+  background: rgba(255,255,255,.55);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.nav-wrap{
+  display:flex; align-items:center; justify-content:space-between;
+  min-height:64px;
+}
+.brand{
+  font-weight:700; letter-spacing:.08em; text-decoration:none; color:var(--text);
+}
+.nav{
+  display:flex; gap:8px; align-items:center;
+}
+.nav-link{
+  text-decoration:none; color:#004643;
+  padding:10px 14px; border-radius:12px;
+}
+.nav-link:hover{ background:#eaf6f6; color:#00796b; }
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 16px; border-radius:14px; text-decoration:none;
+  border:1px solid transparent; font-weight:600;
+}
+.btn-outline{
+  border:1px solid #cfeaea;
+  background:transparent;
+  color:var(--text);
+}
+.btn-outline:hover{
+  background:#eaf6f6;
+  color:var(--text);
+}
+.btn-primary{
+  background:var(--accent); color:white; box-shadow:var(--shadow);
+}
+.btn-primary:hover{ background:var(--accent-2); }
+
+/* Hamburger (mobile) */
+.hamburger{
+  display:none; background:transparent; border:0; font-size:28px; color:var(--text);
+}
+
+/* Hero */
+.hero{
+  padding: clamp(28px, 4vw, 56px) 0;
+}
+
+/* --- 3 column hero main --- */
+.hero-grid-3{
+  display:grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items:center;
+  gap:28px;
+}
+
+.hero-img{
+  width:100%;
+  height:auto;
+  max-width:300px;
+  border-radius:16px;
+}
+
+.hero-text h1{
+  font-family:'Cinzel', serif;
+  color:var(--text);
+  letter-spacing:.2rem;
+  text-transform:uppercase;
+  margin:0 0 10px 0;
+}
+.lead{
+  font-size:clamp(1rem, 2.2vw, 1.25rem);
+  color:#0a5553;
+}
+
+/*Section*/ 
+.section{
+  padding: (20px, 4vw, 10px) 0;
+}
+.view-districts-wrapper {
+  margin-bottom: 40px; /* clean, controlled spacing */
+}
+
+
+
+
+/* Grid (cards) */
+.grid{
+  display:grid; gap:18px;
+  grid-template-columns: repeat(4, 1fr);
+
+  align-items:stretch; 
+}
+.card{
+  background:var(--card); border-radius:18px; padding:4px;
+  box-shadow:var(--shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+
+  height:100%; 
+}
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(0,0,0,.10);
+}
+.img-square{
+  width:100%; aspect-ratio:1/1; display:block; overflow:hidden; border-radius:14px;
+}
+.img-square img{
+  width:100%; height:100%; object-fit:cover; display:block;
+  transition: transform .5s ease;
+}
+.img-square:hover img{ transform: scale(1.06); }
+.card-content{
+  flex:1;
+}
+
+.card-title{
+  margin:10px 2px 0 2px;
+  font-family:'Bacasime Antique', serif;
+  font-size:1.15rem; text-transform:capitalize; color:#044447;
+  text-align:center;
+}
+
+/* Scroll Up */
+.scrollup{
+  position:fixed; right:20px; bottom:20px; z-index:999;
+  font-size:3rem; color:#0a0a0a; text-decoration:none;
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,.18));
+}
+
+/* Footer */
+/* FOOTER DESIGN */
+.footer {
+  background: rgba(0, 77, 77, 0.07);
+  padding: 40px 0;
+  border-top: 1px solid #cce5e5;
+  margin-top: 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1frw);
+  gap: 28px;
+}
+
+.footer-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #003c3b;
+  margin-bottom: 12px;
+}
+
+.footer-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #004d4d;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #003c3b;
+  margin: 4px 0;
+}
+
+.footer-link {
+  display: block;
+  margin: 4px 0;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #005f5f;
+  transition: .2s;
+}
+
+.footer-link:hover {
+  color: #00a6a6;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ========================== MOBILE FIXES ========================== */
+@media (max-width: 760px){
+
+  /* mobile nav */
+  .nav{ 
+    position:fixed; inset:64px 0 auto 0; 
+    background:rgba(255,255,255,.98); backdrop-filter: blur(8px);
+    padding:14px; display:none; flex-direction:column; gap:10px; 
+    box-shadow: var(--shadow);
+  }
+  .nav.open{ display:flex; }
+  .hamburger{ display:inline-flex; }
+
+  /* hero stack */
+  .hero-grid-3{
+    grid-template-columns:1fr;
+  }
+
+  .hero-text{
+    text-align:center;
+  }
+
+  .hero-img{
+    max-width:180px;
+    margin-inline:auto;
+  }
+
+  .hero-text h1{
+    font-size:1.4rem;
+    letter-spacing:0.15rem;
+  }
+
+  .lead{
+   font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #004d4d;
+    margin-bottom: 14px;
+}
+  }
+
+  .hero{
+    padding: 20px 0;
+  }
+}
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .img-square {
+    aspect-ratio: 1/1.1;  /* stable height */
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 430px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* -----------------------------
+   Chennai About Section Styling
+   Elegant Tamil Tourism Style
+------------------------------*/
+
+.sub-title {
+  font-family: 'Playfair Display', serif; 
+  font-size: 32px;
+  font-weight: 600;
+  color: #004d4d; /* deep teal */
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.sub-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #293737; /* deep teal */
+  margin-top: 24px;
+  margin-bottom: 6px;
+}
+
+.info-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #004d4d; /* muted dark */
+  margin-bottom: 14px;
+}
+
+

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krishnagiri | Tamil Nadu Tourism</title>
+  <link rel="stylesheet" href="Tourism.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">Tamil Nadu Tourism</a>
+  </div>
+</header>
+
+<!-- Title + Lead -->
+<section class="section">
+  <div class="container center">
+    <h1 class="section-title">Krishnagiri – Gateway to Tamil Nadu, Hills, Lakes & Royal Fort Heritage
+</h1>
+    <p class="lead">
+      A land of ancient forts, peaceful lakes, mango farms and deep historical heritage — Krishnagiri is the scenic gateway to Tamil Nadu from Karnataka.
+    </p>
+  </div>
+</section>
+
+<!-- Culture / Heritage Section -->
+<section class="section">
+  <div class="container">
+
+    <h3 class="sub-heading">🏯 Ancient Fort Heritage</h3>
+    <p class="info-text">
+      Krishnagiri has been a major strategic location since ancient times. The district is filled with hill forts, 
+      stone architecture and historic routes used by kings and warriors.
+    </p>
+
+    <h3 class="sub-heading">🌿 Hills, Lakes & Nature</h3>
+    <p class="info-text">
+      With rocky hill ranges, calm lakes and lush forests, Krishnagiri is a paradise for nature lovers.
+      Sunsets near the dam and Barur lake are especially beautiful.
+    </p>
+
+    <h3 class="sub-heading">🍋 Mango Capital of Tamil Nadu</h3>
+    <p class="info-text">
+      Krishnagiri is one of India’s top mango-producing regions. The district is famous for its 
+      delicious sweet-and-juicy mango varieties.
+    </p>
+
+    <h3 class="sub-heading">🕉️ Culture & Temples</h3>
+    <p class="info-text">
+      Historic temples, hill shrines and sacred sites add a spiritual charm to the district.
+      Traditional art, farming culture and local festivals thrive here.
+    </p>
+
+    <h3 class="sub-heading">🍛 Local Food</h3>
+    <p class="info-text">
+      The cuisine is simple and flavourful — known for traditional meals, millet dishes, fresh mango recipes 
+      and Kongu-style cooking influence.
+    </p>
+
+  </div>
+</section>
+
+<!-- Places Grid -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Krishnagiri Fort -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/krishnagiri/krishnagirifort.jpg" alt="Krishnagiri Fort" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Krishnagiri Fort</h3>
+        <p>
+          A 16th-century historic fort built on a rocky hill — once a major military hub and still offering incredible panoramic views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Krishnagiri+Fort')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Barur Lake -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/krishnagiri/barur.jpg" alt="Barur Lake" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Barur Lake</h3>
+        <p>
+          A calm scenic lake near Pochampalli — ideal for peaceful evening walks, photography 
+          and watching birds settle on the water.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Barur+Lake+Krishnagiri')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Rajaji Memorial House -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/krishnagiri/rajaji.jpg" alt="Rajaji Memorial House" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Rajaji Memorial House</h3>
+        <p>
+          The birthplace of C. Rajagopalachari (Rajaji) — freedom fighter, statesman and the last Governor-General of India.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Rajaji+Memorial+House+Thorapalli')">
+        View in Maps
+      </button>
+    </article>
+
+    <!-- Krishnagiri Dam -->
+    <article class="card">
+      <div class="img-square">
+        <img src="images/krishnagiri/krishnagiri_dam.jpg" alt="Krishnagiri Dam" />
+      </div>
+      <div class="card-content">
+        <h3 class="card-title">Krishnagiri Dam</h3>
+        <p>
+          A beautiful dam across the Thenpennai river — best enjoyed during sunrise and sunset 
+          with cool breezes and green hill views.
+        </p>
+      </div>
+      <button class="btn btn-primary"
+        onclick="window.open('https://www.google.com/maps/search/?api=1&query=Krishnagiri+Dam')">
+        View in Maps
+      </button>
+    </article>
+
+  </div>
+</section>
+
+<a href="#" class="scrollup" aria-label="Scroll to top">
+  <ion-icon name="arrow-up-circle"></ion-icon>
+</a>
+
+<footer class="footer">
+  <div class="container small">
+    © <span id="year"></span> Tamil Nadu Tourism
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
